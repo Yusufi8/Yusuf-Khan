@@ -70,20 +70,16 @@ As an **Odoo Technical Trainee** at **Tidal Wave Infotech, Chennai** (Jul 2025 t
 
 ## What is your education?
 asked: education | degree | qualification | college | university | mca | bca | studies
-next: Do you have certifications? | How much experience do you have?
+next: How much experience do you have? | What have you built?
 
 - **MCA** (Master of Computer Applications), University of Madras, 2025 to 2027 (in progress)
 - **BCA**, St. Joseph's College (Arts & Science), 2022 to 2025
 
 ## Do you have certifications?
 asked: certificates | certification | certified | courses | odoo certification
-next: What is your education? | What are your skills?
+next: What have you built? | Can I see a demo?
 
-- Oracle Cloud Infrastructure (2022)
-- MongoDB Atlas Search (2022)
-- Digital 101, IT-ITeS Sector Skills Council NASSCOM (2022)
-
-The Odoo certification for the latest version is next on my list.
+I don't list certifications. The best way to judge my work is what I've built: the **Projects** section of this page has five screens you can click through, and I'm happy to walk you through any of them on a call.
 
 ## Which languages do you speak?
 asked: languages | tamil | hindi | urdu | english | do you speak arabic | communication
